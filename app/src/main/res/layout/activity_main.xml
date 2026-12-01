@@ -62,7 +62,9 @@
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvSaldo" />
+        app:layout_constraintTop_toBottomOf="@id/tvSaldo"
+        android:onClick="abrirDeposito"
+         />
 
     <Button
         android:id="@+id/btnRecursos"
@@ -75,7 +77,9 @@
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/btnDepositar" />
+        app:layout_constraintTop_toBottomOf="@id/btnDepositar"
+        android:onClick="abrirRecursos"
+         />
 
     <Button
         android:id="@+id/btnConverter"
@@ -88,6 +92,8 @@
         android:textSize="16sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/btnRecursos" />
+        app:layout_constraintTop_toBottomOf="@id/btnRecursos"
+        android:onClick="abrirConverter"
+         />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
