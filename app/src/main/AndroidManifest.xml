@@ -16,16 +16,20 @@
 
         <activity
             android:name=".controller.DepositoActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".controller.RecursosActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".controller.ConverterActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
     
         <activity
             android:name=".controller.MainActivity"
+            android:screenOrientation="portrait"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
