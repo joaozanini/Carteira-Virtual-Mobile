@@ -34,7 +34,7 @@ class DepositoActivity : AppCompatActivity() {
     fun depositar(view: View) {
         if (etValor.text.isNotEmpty()) {
             try {
-                val valor: Double = etValor.text.toString().toDouble()
+                val valor: Double = etValor.text.toString().replace(",", ".").toDouble()
 
                 if (valor > 0) {
                     val real = recursoDAO.getRecursoByMoeda("BRL")

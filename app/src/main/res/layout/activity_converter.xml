@@ -29,6 +29,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="72dp"
         android:ems="10"
+        android:digits="0123456789.,"
         android:hint="Digite o valor"
         android:inputType="numberDecimal"
         app:layout_constraintEnd_toEndOf="parent"

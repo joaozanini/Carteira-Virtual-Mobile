@@ -69,7 +69,7 @@ class ConverterActivity : AppCompatActivity() {
 
     fun converter(view: View){
 
-        val valor = etValor.text.toString().trim().toDoubleOrNull();
+        val valor = etValor.text.toString().trim().replace(",", ".").toDoubleOrNull();
 
         if (valor == null || valor <= 0.00) {
             etValor.error = "Erro ao tentar converter, informe um valor válido!";
